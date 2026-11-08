@@ -2590,17 +2590,23 @@ const [projectCarouselIndex, setProjectCarouselIndex] = useState(0); // For proj
       {/* Logo - Top Left - Fixed */}
       <div className="fixed left-2 lg:left-5 top-2 lg:top-4 z-50">
         <a href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity cursor-pointer">
-          <img 
-            src="/pursuit-wordmark.png" 
-            alt="Pursuit" 
-            className="h-8"
-          />
+          {/* On very narrow phones the full wordmark (~123px) collides with the
+              fixed search/toggle/menu cluster, so clip to the "P" mark only. */}
+          <span className="block overflow-hidden max-[389px]:w-[29px] lg:w-auto shrink-0">
+            <img
+              src="/pursuit-wordmark.png"
+              alt="Pursuit"
+              width={123}
+              height={32}
+              className="h-8 w-auto max-w-none"
+            />
+          </span>
           <span className="text-sm lg:text-base hidden lg:inline">Lookbook</span>
         </a>
       </div>
 
       {/* Mobile: Fixed Top Right - Search, View Toggles, and Hamburger in one unit */}
-      <div className="lg:hidden fixed top-2 left-[5.5rem] right-2 z-50 flex items-center justify-end gap-2">
+      <div className="lg:hidden fixed top-2 left-14 min-[390px]:left-[5.5rem] right-2 z-50 flex items-center justify-end gap-2">
         <div 
           className="relative"
           style={{
@@ -2873,7 +2879,7 @@ const [projectCarouselIndex, setProjectCarouselIndex] = useState(0); // For proj
         {/* Hamburger Menu Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="bg-white rounded-md border border-gray-200 h-11 w-11 flex items-center justify-center"
+          className="bg-white rounded-md border border-gray-200 h-11 w-11 shrink-0 flex items-center justify-center"
           aria-label="Toggle menu"
         >
           {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
