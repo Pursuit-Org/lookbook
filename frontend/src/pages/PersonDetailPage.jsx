@@ -3243,7 +3243,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
               {/* Tabs */}
               <div className="flex gap-1 border-b">
                 <button
-                  className={`flex-1 py-2 text-sm transition-colors ${
+                  className={`flex-1 py-3 lg:py-2 text-sm transition-colors ${
                     filterView === 'people' 
                       ? 'border-b-2 font-semibold' 
                       : 'text-gray-500 hover:text-gray-700 font-medium'
@@ -3254,7 +3254,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                   PEOPLE
                 </button>
                 <button
-                  className={`flex-1 py-2 text-sm transition-colors ${
+                  className={`flex-1 py-3 lg:py-2 text-sm transition-colors ${
                     filterView === 'projects' 
                       ? 'border-b-2 font-semibold' 
                       : 'text-gray-500 hover:text-gray-700 font-medium'
@@ -3283,7 +3283,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                           navigate('/people');
                           analytics.filterApplied('people_group', 'AI-Native Builders', 'people');
                         }}
-                        className={`w-full text-left px-3 py-1 rounded-lg text-sm transition-all ${
+                        className={`w-full text-left px-3 py-3 lg:py-1 rounded-lg text-sm transition-all ${
                           selectedPeopleGroup === PEOPLE_GROUP_BUILDERS
                             ? 'bg-[#4242ea] text-white font-medium'
                             : 'bg-white hover:bg-gray-100 text-gray-700'
@@ -3302,7 +3302,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                           navigate(`/people/filter/${PEOPLE_GROUP_UFT}`);
                           analytics.filterApplied('people_group', 'UFT AI Ambassadors', 'people');
                         }}
-                        className={`w-full text-left px-3 py-1 rounded-lg text-sm transition-all ${
+                        className={`w-full text-left px-3 py-3 lg:py-1 rounded-lg text-sm transition-all ${
                           selectedPeopleGroup === PEOPLE_GROUP_UFT
                             ? 'bg-[#4242ea] text-white font-medium'
                             : 'bg-white hover:bg-gray-100 text-gray-700'
@@ -3324,7 +3324,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                         availablePeopleFilters.skills.map(skill => (
                         <div 
                           key={skill} 
-                          className="flex items-center space-x-2 min-h-[1.75rem] py-0"
+                          className="flex items-center space-x-2 min-h-[2.75rem] lg:min-h-[1.75rem] py-0"
                           onMouseDown={(e) => e.preventDefault()}
                         >
                           <Checkbox
@@ -3345,7 +3345,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                               analytics.filterApplied('skill', skill, 'people');
                             }}
                           />
-                          <label htmlFor={`skill-${skill}`} className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                          <label htmlFor={`skill-${skill}`} className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                             {skill}
                           </label>
                         </div>
@@ -3365,7 +3365,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                         availablePeopleFilters.industries.map(industry => (
                         <div 
                           key={industry} 
-                          className="flex items-center space-x-2 min-h-[1.75rem] py-0"
+                          className="flex items-center space-x-2 min-h-[2.75rem] lg:min-h-[1.75rem] py-0"
                           onMouseDown={(e) => e.preventDefault()}
                         >
                           <Checkbox
@@ -3386,7 +3386,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                               analytics.filterApplied('industry', industry, 'people');
                             }}
                           />
-                          <label htmlFor={`industry-${industry}`} className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                          <label htmlFor={`industry-${industry}`} className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                             {industry}
                           </label>
                         </div>
@@ -3403,37 +3403,37 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                   <div className="space-y-2">
                     <div className="flex items-center space-x-2">
                       <Checkbox id="has-demo-video" />
-                      <label htmlFor="has-demo-video" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="has-demo-video" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         Has Demo Video
                       </label>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Checkbox id="open-to-relocate" />
-                      <label htmlFor="open-to-relocate" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="open-to-relocate" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         Open to Relocate
                       </label>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Checkbox id="open-to-work" />
-                      <label htmlFor="open-to-work" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="open-to-work" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         Open to Work
                       </label>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Checkbox id="freelance" />
-                      <label htmlFor="freelance" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="freelance" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         Freelance
                       </label>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Checkbox id="nyc-based" />
-                      <label htmlFor="nyc-based" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="nyc-based" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         NYC-based
                       </label>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Checkbox id="remote-only" />
-                      <label htmlFor="remote-only" className="text-sm cursor-pointer" style={{fontWeight: 400}}>
+                      <label htmlFor="remote-only" className="text-sm cursor-pointer flex-1 py-3 lg:py-0" style={{fontWeight: 400}}>
                         Remote Only
                       </label>
                     </div>
@@ -3467,7 +3467,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                                 analytics.filterApplied('initiative', initiative.name, 'projects');
                               }
                             }}
-                            className={`w-full text-left px-3 py-1 rounded-lg text-sm transition-all ${
+                            className={`w-full text-left px-3 py-3 lg:py-1 rounded-lg text-sm transition-all ${
                               selectedInitiative === initiative.slug
                                 ? 'bg-[#4242ea] text-white font-medium'
                                 : 'bg-white hover:bg-gray-100 text-gray-700'
@@ -3488,7 +3488,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                       {availableProjectFilters.skills.map(skill => (
                         <div 
                           key={skill} 
-                          className="flex items-center space-x-2 min-h-[1.75rem] py-0"
+                          className="flex items-center space-x-2 min-h-[2.75rem] lg:min-h-[1.75rem] py-0"
                           onMouseDown={(e) => e.preventDefault()}
                         >
                           <Checkbox 
@@ -3509,7 +3509,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                               analytics.filterApplied('skill', skill, 'projects');
                             }}
                           />
-                          <Label htmlFor={`proj-skill-${skill}`} className="text-sm cursor-pointer">
+                          <Label htmlFor={`proj-skill-${skill}`} className="text-sm cursor-pointer flex-1 py-3 lg:py-0">
                             {skill}
                           </Label>
                         </div>
@@ -3525,7 +3525,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                       {availableProjectFilters.sectors.map(sector => (
                         <div 
                           key={sector} 
-                          className="flex items-center space-x-2 min-h-[1.75rem] py-0"
+                          className="flex items-center space-x-2 min-h-[2.75rem] lg:min-h-[1.75rem] py-0"
                           onMouseDown={(e) => e.preventDefault()}
                         >
                           <Checkbox 
@@ -3546,7 +3546,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                               analytics.filterApplied('sector', sector, 'projects');
                             }}
                           />
-                          <Label htmlFor={`proj-sector-${sector}`} className="text-sm cursor-pointer">
+                          <Label htmlFor={`proj-sector-${sector}`} className="text-sm cursor-pointer flex-1 py-3 lg:py-0">
                             {sector}
                           </Label>
                         </div>
@@ -4532,7 +4532,7 @@ mobileMenuOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
                                     setViewMode('projects');
                                     navigate(`/projects/${project.slug}`);
                                   }}
-                                  className="text-sm inline-flex items-center gap-1 hover:underline cursor-pointer"
+                                  className="text-sm inline-flex items-center gap-1 hover:underline cursor-pointer min-h-[44px] lg:min-h-0"
                                   style={{color: '#4242ea'}}
                                 >
                                   Learn More →
