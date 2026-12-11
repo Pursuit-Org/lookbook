@@ -128,7 +128,8 @@ const getAllProfiles = async (filters = {}) => {
         FROM employment_records er
         WHERE er.user_id = p.user_id
           AND er.engagement_stage = 'active'
-          AND er.employment_type = 'full_time'
+          AND er.relationship = 'employee'
+          AND er.is_fte = true
           AND er.company_name IS NOT NULL
           AND btrim(er.company_name) <> ''
         ORDER BY er.start_date DESC NULLS LAST, er.created_at DESC NULLS LAST
